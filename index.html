@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selvasankari | Python & Full Stack Developer</title>
+  <meta name="description" content="Selvasankari – Python Developer and Full Stack Web Developer based in Tamil Nadu, India." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SS<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <!-- Animated grid background -->
+    <div class="hero-grid"></div>
+    <!-- Floating orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-container">
+      <!-- Left: Text Content -->
+      <div class="hero-text" data-aos="fade-right">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Opportunities
+        </div>
+        <h1 class="hero-name">
+          <span class="name-first">Selva</span><br/>
+          <span class="name-last">sankari</span>
+        </h1>
+        <div class="hero-role">
+          <span class="role-prefix">I build </span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-tagline">
+          Crafting elegant digital experiences through clean code,<br/>
+          creative thinking, and a passion for building the web.
+        </p>
+        <div class="hero-location">
+          <i class="fa-solid fa-location-dot"></i>
+          Tamil Nadu, India
+        </div>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <span>Get In Touch</span>
+          </a>
+        </div>
+        <!-- Quick stats -->
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">7+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">1+</span>
+            <span class="stat-label">Project</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">BBA</span>
+            <span class="stat-label">Graduate</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Avatar / Visual -->
+      <div class="hero-visual" data-aos="fade-left">
+        <div class="avatar-frame">
+          <div class="avatar-ring ring-1"></div>
+          <div class="avatar-ring ring-2"></div>
+          <div class="avatar-img">
+            <!-- Initials avatar if no image -->
+            <div class="avatar-initials">SS</div>
+          </div>
+          <!-- Floating tech tags -->
+          <div class="float-tag tag-python">
+            <i class="fab fa-python"></i> Python
+          </div>
+          <div class="float-tag tag-js">
+            <i class="fab fa-js"></i> JavaScript
+          </div>
+          <div class="float-tag tag-mysql">
+            <i class="fa-solid fa-database"></i> MySQL
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// 01. about</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left card -->
+        <div class="about-card glass-card" data-aos="fade-right">
+          <div class="about-icon-wrap">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <h3>Developer &amp; Problem Solver</h3>
+          <p>
+            I'm <strong>Selvasankari</strong>, a passionate Python and  Web Developer
+            based in Tamil Nadu, India. I love turning ideas into functional, beautiful
+            digital products — from crafting pixel-perfect UIs to architecting robust
+            back-end logic.
+          </p>
+          <p>
+            With a strong foundation in both front-end and back-end technologies,
+            I enjoy taking on projects that challenge me to think creatively and
+            engineer elegantly.
+          </p>
+        </div>
+
+        <!-- Right: highlights -->
+        <div class="about-highlights" data-aos="fade-left">
+          <div class="highlight-item glass-card">
+            <div class="highlight-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="highlight-info">
+              <h4>BBA Graduate</h4>
+              <p>Bachelor of Business Administration — focused on software engineering And Bussiness &amp; web technologies.</p>
+            </div>
+          </div>
+          <div class="highlight-item glass-card">
+            <div class="highlight-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="highlight-info">
+              <h4>Developer</h4>
+              <p>Comfortable across the entire stack — from HTML/CSS/JS front-ends to Python-powered APIs &amp; MySQL databases.</p>
+            </div>
+          </div>
+          <div class="highlight-item glass-card">
+            <div class="highlight-icon"><i class="fa-solid fa-seedling"></i></div>
+            <div class="highlight-info">
+              <h4>Continuous Learner</h4>
+              <p>Actively expanding into Python, always hungry for the next technology that makes building better.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// 02. skills</span>
+        <h2 class="section-title">Tech Stack</h2>
+      </div>
+
+      <div class="skills-grid" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- Skill Card: HTML -->
+        <div class="skill-card glass-card">
+          <div class="skill-icon html-icon">
+            <i class="fab fa-html5"></i>
+          </div>
+          <h4>HTML5</h4>
+          <p>Semantic markup &amp; accessibility</p>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="90"></div>
+          </div>
+          <span class="skill-pct">90%</span>
+        </div>
+
+        <!-- Skill Card: CSS -->
+        <div class="skill-card glass-card">
+          <div class="skill-icon css-icon">
+            <i class="fab fa-css3-alt"></i>
+          </div>
+          <h4>CSS3</h4>
+          <p>Responsive layouts &amp; animations</p>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+          <span class="skill-pct">85%</span>
+        </div>
+
+        <!-- Skill Card: JavaScript -->
+        <div class="skill-card glass-card">
+          <div class="skill-icon js-icon">
+            <i class="fab fa-js"></i>
+          </div>
+          <h4>JavaScript</h4>
+          <p>DOM, ES6+, async patterns</p>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="80"></div>
+          </div>
+          <span class="skill-pct">80%</span>
+        </div>
+
+        <!-- Skill Card: Python -->
+        <div class="skill-card glass-card">
+          <div class="skill-icon py-icon">
+            <i class="fab fa-python"></i>
+          </div>
+          <h4>Python</h4>
+          <p>Scripting, automation &amp; web backends</p>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+          <span class="skill-pct">85%</span>
+        </div>
+
+        <!-- Skill Card: Java -->
+        
+
+        <!-- Skill Card: Spring Boot -->
+        
+
+        <!-- Skill Card: MySQL -->
+        <div class="skill-card glass-card">
+          <div class="skill-icon mysql-icon">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <h4>MySQL</h4>
+          <p>Relational databases &amp; SQL queries</p>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="75"></div>
+          </div>
+          <span class="skill-pct">75%</span>
+        </div>
+
+        <!-- Skill Card: Git -->
+        <div class="skill-card glass-card">
+          <div class="skill-icon git-icon">
+            <i class="fab fa-git-alt"></i>
+          </div>
+          <h4>Git &amp; GitHub</h4>
+          <p>Version control &amp; collaboration</p>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="78"></div>
+          </div>
+          <span class="skill-pct">78%</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// 03. projects</span>
+        <h2 class="section-title">Featured Work</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Travel Website -->
+        <div class="project-card glass-card featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img travel-img">
+            <div class="project-img-overlay">
+              <i class="fa-solid fa-plane-departure"></i>
+            </div>
+            <div class="project-number">01</div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Travel Website</h3>
+            <p class="project-desc">
+              A visually rich travel discovery platform designed to inspire wanderlust.
+              Features destination showcases, interactive UI, responsive design, and smooth
+              page transitions that create an immersive browsing experience for explorers.
+            </p>
+            <ul class="project-features">
+              <li><i class="fa-solid fa-check"></i> Fully Responsive Design</li>
+              <li><i class="fa-solid fa-check"></i> Smooth Scroll Animations</li>
+              <li><i class="fa-solid fa-check"></i> Destination Cards &amp; Gallery</li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-primary" target="_blank" rel="noopener">
+                <i class="fa-solid fa-eye"></i> Live Demo
+              </a>
+              <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener">
+                <i class="fab fa-github"></i> Source
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Placeholder / Coming Soon card -->
+        <div class="project-card glass-card coming-soon" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img coming-img">
+            <div class="project-img-overlay">
+              <i class="fa-solid fa-rocket"></i>
+            </div>
+            <div class="project-number">02</div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">HTML/CSS</span>
+            </div>
+            <h3 class="project-title">Next Project</h3>
+            <p class="project-desc">
+              Something exciting is in the works! A new full-stack project powered by
+              Python on the back-end and an elegant front-end interface. Watch this space
+              for updates.
+            </p>
+            <div class="coming-badge">
+              <i class="fa-solid fa-hammer"></i> In Progress
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION SECTION ========== -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// 04. education</span>
+        <h2 class="section-title">My Journey</h2>
+      </div>
+
+      <div class="timeline" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- BCA -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div class="timeline-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-year">2018 – 2021</span>
+                <span class="timeline-type">Degree</span>
+              </div>
+            </div>
+            <h3>Bachelor Business Administration (BBA)</h3>
+            <p class="timeline-school">Tamil Nadu, India</p>
+            <p class="timeline-desc">
+              I am a BBA graduate with a strong interest in technology, particularly in Python, Artificial Intelligence, and Web Development.
+			  I am passionate about learning modern programming skills and building real-world applications.
+			  I enjoy creating responsive websites and exploring AI-based solutions to solve practical problems. 
+			  I am a quick learner, highly motivated, and eager to grow as a Full Stack Developer..
+            </p>
+            <div class="timeline-skills">
+              <span>Python</span>
+              <span>AI</span>
+              
+              <span>Web Dev</span>
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- Self Learning -->
+        <div class="timeline-item">
+          <div class="timeline-dot active"></div>
+          <div class="timeline-card glass-card active">
+            <div class="timeline-header">
+              <div class="timeline-icon active">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-year">2026 – Present</span>
+                <span class="timeline-type current">Current</span>
+              </div>
+            </div>
+            <h3>Self-Directed Learning &amp; AI Confidence Challange</h3>
+            <p class="timeline-school">Building Real-World Projects</p>
+            <p class="timeline-desc">
+             Participated in the AI Confidence Challenge to enhance my understanding of Artificial Intelligence concepts and improve my problem-solving skills. 
+			 Gained hands-on experience by exploring AI tools and building confidence in applying AI in real-world scenarios.
+            </p>
+            <div class="timeline-skills">
+              <span>Python</span>
+              <span>JavaScript </span>
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">// 05. contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-sub">Have a project in mind or just want to say hi? My inbox is always open.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-card glass-card">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-label">Email</span>
+                <a href="mailto:selvasankari@email.com" class="contact-value">selvasankari@email.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+91XXXXXXXXXX" class="contact-value">+91 XXXXX XXXXX</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div class="social-links glass-card" data-aos="fade-right" data-aos-delay="100">
+            <h4>Find me on</h4>
+            <div class="social-grid">
+              <a href="https://github.com/selvisankari" class="social-btn github" target="_blank" rel="noopener" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+              </a>
+              <a href="http://linkedin.com/in/selvi-u-0550a632a" class="social-btn linkedin" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="mailto:selvasankari@email.com" class="social-btn email" aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap glass-card" data-aos="fade-left">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project or just say hello..."></textarea>
+          </div>
+          <button class="btn btn-primary full-width" id="sendBtn" onclick="handleContactForm()">
+            <span>Send Message</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            Message sent! I'll get back to you soon.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>SS<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-text">
+          Designed &amp; Built with <i class="fa-solid fa-heart" style="color:#e05260"></i> by
+          <strong>Selvasankari</strong>
+        </p>
+        <p class="footer-copy">© 2024 Selvasankari. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="GitHub" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:selvasankari@email.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
